@@ -1,0 +1,39 @@
+{"event_type": "draft_generated", "payload": {"draft_id": "draft_1", "articles_used": ["a1", "a2"]}, "timestamp": "2025-10-21T20:50:12.657862"}
+{"event_type": "draft_generated", "payload": {"draft_id": "draft_2", "articles_used": ["a2", "a3"]}, "timestamp": "2025-10-20T20:50:12.657862"}
+{"event_type": "draft_generated", "payload": {"draft_id": "draft_3", "articles_used": ["a3", "a4"]}, "timestamp": "2025-10-19T20:50:12.657862"}
+{"event_type": "draft_generated", "payload": {"draft_id": "draft_4", "articles_used": ["a1", "a1"]}, "timestamp": "2025-10-18T20:50:12.657862"}
+{"event_type": "draft_generated", "payload": {"draft_id": "draft_5", "articles_used": ["a2", "a2"]}, "timestamp": "2025-10-17T20:50:12.657862"}
+{"event_type": "draft_generated", "payload": {"draft_id": "draft_6", "articles_used": ["a3", "a3"]}, "timestamp": "2025-10-16T20:50:12.657862"}
+{"event_type": "draft_reviewed", "payload": {"draft_id": "draft_1", "accepted": true, "review_time_seconds": 30}, "timestamp": "2025-10-21T20:50:12.657862"}
+{"event_type": "draft_reviewed", "payload": {"draft_id": "draft_2", "accepted": false, "review_time_seconds": 40}, "timestamp": "2025-10-20T20:50:12.657862"}
+{"event_type": "draft_reviewed", "payload": {"draft_id": "draft_3", "accepted": true, "review_time_seconds": 50}, "timestamp": "2025-10-19T20:50:12.657862"}
+{"event_type": "draft_reviewed", "payload": {"draft_id": "draft_4", "accepted": false, "review_time_seconds": 60}, "timestamp": "2025-10-18T20:50:12.657862"}
+{"event_type": "email_sent", "payload": {"newsletter_id": "n1", "sent_count": 120}, "timestamp": "2025-10-21T20:50:12.657862"}
+{"event_type": "email_sent", "payload": {"newsletter_id": "n2", "sent_count": 130}, "timestamp": "2025-10-20T20:50:12.657862"}
+{"event_type": "email_sent", "payload": {"newsletter_id": "n3", "sent_count": 140}, "timestamp": "2025-10-19T20:50:12.657862"}
+{"event_type": "draft_generated", "payload": {"draft_id": "bac5e478-4d5a-4049-92bd-e15402b96f7f", "user_style": "professional", "style_profile_id": null, "article_count": 5}, "timestamp": "2025-10-21T20:51:25.800688"}
+{"event_type": "draft_generated", "payload": {"draft_id": "9c5362ef-dbde-441a-b05a-a56bcc9f4e3e", "user_style": "professional", "style_profile_id": null, "article_count": 5}, "timestamp": "2025-10-21T20:55:38.108853"}
+{"event_type": "draft_generated", "payload": {"draft_id": "bb778d8d-3e9c-4657-a09b-4202d43d3688", "user_style": "professional", "style_profile_id": null, "article_count": 5}, "timestamp": "2025-10-21T20:55:57.704712"}
+{"event_type": "draft_generated", "payload": {"draft_id": "abc39005-2ef2-4218-8a14-97a5ed2a0401", "user_style": "professional", "style_profile_id": null, "article_count": 5}, "timestamp": "2025-10-21T21:05:34.963927"}
+{"event_type": "draft_reviewed", "payload": {"draft_id": "b774fcac-ccd1-4f53-89ed-9f2c5e6846e0", "user_id": null, "accepted": false, "review_time_seconds": null, "notes": null}, "timestamp": "2025-10-21T21:06:15.049221"}
+{"event_type": "draft_generated", "payload": {"draft_id": "71b4effa-6f15-4723-abff-a5e4f3321a04", "user_style": "professional", "style_profile_id": null, "article_count": 5}, "timestamp": "2025-10-22T06:50:36.431866"}
+{"event_type": "draft_generated", "payload": {"draft_id": "c9b9f50a-74dc-4fbb-99d7-3b15c1f117dc", "user_style": "professional", "style_profile_id": null, "article_count": 5}, "timestamp": "2025-10-22T07:12:28.178743"}
+{"event_type": "email_sent", "payload": {"subject": "Daily Tech Briefing - October 22, 2025", "sent_count": 1, "total_subscribers": 1, "timestamp": "2025-10-22T07:12:34.114420"}, "timestamp": "2025-10-22T07:12:34.114420"}
+{"event_type": "daily_newsletter_sent", "payload": {"articles_fetched": 0, "trends_analyzed": 20, "subscribers_reached": 1, "timestamp": "2025-10-22T12:42:34.450164"}, "timestamp": "2025-10-22T07:12:34.450164"}
+{"event_type": "draft_generated", "payload": {"draft_id": "ed35183f-aa85-4620-b2b8-0e9a0a76ff64", "user_style": "professional", "style_profile_id": null, "article_count": 5}, "timestamp": "2025-10-22T07:35:30.452935"}
+{"event_type": "email_sent", "payload": {"subject": "Top Stories", "sent_count": 1, "total_subscribers": 1, "timestamp": "2025-10-22T07:35:37.638748"}, "timestamp": "2025-10-22T07:35:37.638748"}
+{"event_type": "daily_newsletter_sent", "payload": {"articles_fetched": 0, "trends_analyzed": 20, "subscribers_reached": 1, "timestamp": "2025-10-22T13:05:38.049773"}, "timestamp": "2025-10-22T07:35:38.049773"}
+{"event_type": "draft_generated", "payload": {"draft_id": "3d24f059-74a5-4389-ada5-d599f62b1f1d", "user_style": "professional", "style_profile_id": null, "article_count": 5}, "timestamp": "2025-10-22T07:57:19.840554"}
+{"event_type": "articles_fetched", "payload": {"new_articles_count": 6, "timestamp": "2025-10-22T17:38:56.430638"}, "timestamp": "2025-10-22T12:08:56.431639"}
+{"event_type": "articles_fetched", "payload": {"new_articles_count": 0, "timestamp": "2025-10-22T17:47:43.345786"}, "timestamp": "2025-10-22T12:17:43.348786"}
+{"event_type": "draft_generated", "payload": {"draft_id": "37e944f6-b662-4976-9a98-784d16b3b25b", "user_style": "professional", "style_profile_id": null, "article_count": 5}, "timestamp": "2025-10-22T13:24:52.769251"}
+{"event_type": "email_sent", "payload": {"subject": "Daily Tech Briefing - October 22, 2025", "sent_count": 1, "total_subscribers": 1, "timestamp": "2025-10-22T13:25:14.818847"}, "timestamp": "2025-10-22T13:25:14.818847"}
+{"event_type": "articles_fetched", "payload": {"new_articles_count": 2, "timestamp": "2025-10-22T19:08:07.062073"}, "timestamp": "2025-10-22T13:38:07.062073"}
+{"event_type": "trends_analyzed", "payload": {"articles_analyzed": 20, "timestamp": "2025-10-22T19:08:10.745794"}, "timestamp": "2025-10-22T13:38:10.746792"}
+{"event_type": "daily_newsletter_failed", "payload": {"error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)", "timestamp": "2025-10-22T19:08:41.677964"}, "timestamp": "2025-10-22T13:38:41.677964"}
+{"event_type": "draft_generated", "payload": {"draft_id": "31c80dac-f733-4bd0-bc43-ccd4d499921b", "user_style": "professional", "style_profile_id": null, "article_count": 5}, "timestamp": "2025-10-22T13:42:19.529818"}
+{"event_type": "email_sent", "payload": {"subject": "Daily Tech Briefing - October 22, 2025", "sent_count": 1, "total_subscribers": 1, "timestamp": "2025-10-22T13:44:50.317658"}, "timestamp": "2025-10-22T13:44:50.318666"}
+{"event_type": "draft_generated", "payload": {"draft_id": "318a4d04-a6a6-4e63-948e-4fefd0464ea5", "user_style": "professional", "style_profile_id": null, "article_count": 5}, "timestamp": "2025-10-22T16:57:41.821146"}
+{"event_type": "email_sent", "payload": {"subject": "Daily Tech Briefing - October 22, 2025", "sent_count": 1, "total_subscribers": 1, "timestamp": "2025-10-22T16:58:32.105762"}, "timestamp": "2025-10-22T16:58:32.105762"}
+{"event_type": "draft_generated", "payload": {"draft_id": "4856f09b-3535-4ad9-8bfc-cf158a3fd37d", "user_style": "professional", "style_profile_id": null, "article_count": 5}, "timestamp": "2025-10-22T17:16:02.971464"}
+{"event_type": "email_sent", "payload": {"subject": "CreatorPulse Newsletter - October 22, 2025", "sent_count": 1, "total_subscribers": 1, "timestamp": "2025-10-22T17:17:09.015398"}, "timestamp": "2025-10-22T17:17:09.015398"}

@@ -1,0 +1,16 @@
+streamlit
+supabase
+python-dotenv
+feedparser
+httpx
+sqlalchemy
+psycopg2-binary  # or supabase's preferred driver
+groq
+mailersend
+pandas
+requests
+python-dateutil
+python-docx
+beautifulsoup4
+sendgrid
+certifi  # SSL certificate bundle for secure RSS feed fetching
